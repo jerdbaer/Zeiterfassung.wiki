@@ -1,6 +1,9 @@
 # TimeMachine
 
 ## Projekt
+[Projektfortschritt](https://github.com/jerdbaer/Zeiterfassung/wiki/Projektdokumentation)
+[Rollen](https://github.com/jerdbaer/Zeiterfassung/wiki/Projektteam)
+
 
 
 ## Code
