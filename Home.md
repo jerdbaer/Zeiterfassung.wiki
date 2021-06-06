@@ -1,11 +1,12 @@
 # TimeMachine
 
 ## Projekt
-[Projektfortschritt](https://github.com/jerdbaer/Zeiterfassung/wiki/Projektdokumentation)
-[Rollen](https://github.com/jerdbaer/Zeiterfassung/wiki/Projektteam)
+* [Projektfortschritt](https://github.com/jerdbaer/Zeiterfassung/wiki/Projektdokumentation)
+* [Rollen](https://github.com/jerdbaer/Zeiterfassung/wiki/Projektteam)
 
 
+***
 
 ## Code
-[Code Style](https://github.com/jerdbaer/Zeiterfassung/wiki/Codestyle)
-[Clean Code by Hannes](https://github.com/jerdbaer/Zeiterfassung/wiki/Clean-Code-by-Hannes)
+* [Code Style](https://github.com/jerdbaer/Zeiterfassung/wiki/Codestyle)
+* [Clean Code by Hannes](https://github.com/jerdbaer/Zeiterfassung/wiki/Clean-Code-by-Hannes)
