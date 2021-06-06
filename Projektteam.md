@@ -2,6 +2,10 @@
 
 | Name        | Rolle           | 
 | ------------- |:-------------:| 
-| Finn Blum      |  |
-| Finn Blum      |  |
-| Finn Blum      |  |
+| Finn Blum | Design, UI |
+| Josephine Luksch | Business Analyst, Tester |
+| Julian Erleben|   |
+| Lars Röhrig | Design, UI |
+| Simon Valiente | DEV |
+| Sören Fröhlich |  |
+| Tom Weißflog  | DEV |
