@@ -4,8 +4,8 @@
 | ------------- |:-------------:| 
 | Finn Blum | Design, UI |
 | Josephine Luksch | Business Analyst, Tester |
-| Julian Erleben|   |
+| Julian Erleben| DEV  |
 | Lars Röhrig | Design, UI |
 | Simon Valiente | DEV |
-| Sören Fröhlich |  |
+| Sören Fröhlich | DEV |
 | Tom Weißflog  | RE, DEV |
