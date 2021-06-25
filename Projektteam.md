@@ -8,4 +8,4 @@
 | Lars Röhrig | Design, UI |
 | Simon Valiente | DEV |
 | Sören Fröhlich |  |
-| Tom Weißflog  | DEV |
+| Tom Weißflog  | RE, DEV |
